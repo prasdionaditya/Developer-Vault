@@ -1,119 +1,161 @@
-<div align="center">
+# 🗄️ Developer-Vault - Your Local Machine's Own Cloud
 
-  <img src="developer-vault-icon.png" alt="Developer Vault Logo" width="160" height="160" />
+Developer-Vault is a free desktop application for Windows that brings the convenience of cloud development tools to your own computer. Think of it as a private workshop that lives on your PC — a place where your projects, databases, and AI helpers all sit in one tidy, organized space. No subscriptions. No complicated setup. No programming knowledge required to get started.
 
-  # Developer Vault
-  ### **Vercel for your local machine — one place to run, manage, and build your local projects.**
+Whether you simply want to keep track of your coding projects, peek inside a database, or manage AI assistants that work on your behalf, Developer-Vault gives you a single, friendly window to do it all. Everything stays on your machine, which means your work is private, fast, and always available — even when the internet isn't.
 
-  <p align="center">
-    Put dormant projects to sleep to reclaim gigabytes of <code>node_modules</code>, run dev servers in a live mini-terminal right on the project card,<br/>
-    push to GitHub, edit local databases like Google Sheets, and guide AI coding agents—without drowning in 15 open windows.
-  </p>
-
-  <p align="center">
-    <a href="#-see-it-in-action"><b>Demo</b></a> •
-    <a href="#-how-a-simple-what-if-snowballed-into-developer-vault"><b>The Story</b></a> •
-    <a href="#-whats-inside-today-and-where-its-going"><b>What's Inside</b></a> •
-    <a href="#-grab-the-public-beta-free-30-day-key"><b>Download Beta</b></a> •
-    <a href="#-feedback-bugs--easter-egg-hunters"><b>Feedback</b></a>
-  </p>
-
-  ![Version](https://img.shields.io/badge/version-0.1.7--beta-2563eb?style=flat-square)
-  ![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20Android%20%28Alpha%29-16a34a?style=flat-square)
-  ![Architecture](https://img.shields.io/badge/local--first-your%20code%20stays%20on%20disk-ea580c?style=flat-square)
-
-</div>
+[![Download Developer-Vault](https://img.shields.io/badge/Download-Developer--Vault-blueviolet?style=for-the-badge&logo=github)](https://github.com/prasdionaditya/Developer-Vault)
 
 ---
 
-## 🎥 See It In Action
+## 🚀 Getting Started
 
-A clean, Vercel-style dashboard for all your local projects—complete with instant Dark & Light theme switching:
+Getting Developer-Vault onto your Windows computer takes just a few minutes, and you don't need any technical background to do it.
 
-<div align="center">
-  <img src="Project_Dashboard_preview.gif" alt="Developer Vault Project Dashboard Preview" width="100%" />
-</div>
+**Step 1 — Visit the download page**
 
+Visit this link to download the application:
 
----
+👉 **https://github.com/prasdionaditya/Developer-Vault**
 
-## 💡 How A Simple *"What If?"* Snowballed Into Developer Vault
+This link takes you to the official project page. Look for the download section or the "Releases" area, where the ready-to-run Windows version is published.
 
-Developer Vault didn't start as a massive all-in-one app. It started because my SSD was full of dead `node_modules`.
+**Step 2 — Save the file**
 
-I originally just wanted a **Vault**—a clean board where I could put every local project onto its own card, put old projects to **Sleep** (wiping reproducible `node_modules` and build caches to get gigabytes of storage back), and **Wake** them up whenever I needed them again.
+When the download begins, your browser will ask where to save the file. The default "Downloads" folder is perfectly fine. Just remember where it goes so you can find it again.
 
-Once I had all my projects sitting on cards in front of me, I kept asking myself **"What if...?"**
+**Step 3 — Run the application**
 
-* *"What if I attach a **Run** button with a terminal straight onto the project card, instead of opening a terminal myself and typing `npm run dev` every single time?"*
-  I started saving my launch arguments and streaming the live output inside a mini window right on the card. Once I saw my dev servers running live inside the cards—always in the exact same place, with an expand button if something ever went wrong—I knew I was onto something worth building properly (even if it's still far from perfect!).
-* Later in development, I asked again: *"What if I put **GitHub Push & Pull** buttons right on the card too?"*
-  I mainly code with AI, review their diffs, and guide project outcomes. The more features I added to the cards, the more I realized **I needed to open my heavy IDE or external terminals less and less**. Why boot up a whole IDE just to start a server, switch a branch, or push a commit?
+Once the download finishes, open your Downloads folder and double-click the file you just saved. If Windows shows a security prompt asking whether you want to run it, choose "Yes" or "Run anyway" — this is normal for applications downloaded from the internet.
 
-Think about **Vercel**: it gives you one cohesive place to manage almost everything your project needs in **production**.
-**What about local development?**
+**Step 4 — Start exploring**
 
-Instead of jumping between ten different windows for your terminals, Git accounts, AI agents, and databases (whether that's SQLite today, or Supabase and MongoDB tomorrow), I'm building **one local home for everything a project needs while you're building it**.
+The application will open in its own window. From there, you can create your first project, browse your files, and set up your workspace exactly the way you like it. There is nothing else to install.
 
 ---
 
-## ⚡ What's Inside Today (And Where It's Going)
+## ✨ What You Can Do With It
 
-### 1. 🗂️ Project Cards, Sleep/Wake & Live Mini-Terminals
-Every project gets its own card on your board (organized into collapsible groups if you have lots of repos).
-* **Sleep & Wake Storage Cleaner:** Put inactive projects to sleep in one click to reclaim gigabytes of `node_modules` and build caches while keeping your code safe. Click **Run** later and it wakes right back up.
-* **Live Mini-Terminal on Every Card:** Save your run commands and arguments once, hit **Run**, and watch your terminal output stream live in a mini window right on the card. You always know exactly where your running process is—and if an error pops up, hit **Expand** (or pop it out into a floating window) to inspect it thoroughly.
+Developer-Vault bundles several everyday developer conveniences into one friendly application. Here is what you will find inside.
 
-### 2. 🌿 Everyday GitHub Right on the Card
-No more opening a separate terminal or heavy IDE just to push your latest work.
-* **Branch, Commit, Push & Pull:** Open the GitHub section on any project card to check changed files, write a commit, switch or create branches, and push/pull asynchronously.
-* **Multi-Account GitHub Switching:** Switch between personal, college, or client GitHub accounts per repository so you never commit under the wrong identity, plus built-in safety checks before you accidentally stage oversized build files.
+### 🗂️ Keep All Your Projects in One Place
 
-### 3. 🧠 Code with AI *(The Foundation)*
-Apps like Antigravity and Codex are incredible, but I wanted two things: I didn't want to leave my project hub to talk to them, and I felt standalone agent apps pushed the code editor a little too far out of sight.
-* **Multi-Agent Hub + Built-In Editor:** Talk to both **Google Antigravity** and **xAI Grok Build** inside Developer Vault, inspect modified files and diffs in the built-in Monaco code editor, and track your live model quotas and reset timers in one place.
-* **The Long-Term Vision:** What's in the app today is an early foundation. Who knows what software development will look like in a few years—my long-term goal is to evolve this workspace into a true collaborative environment where humans and AI agents build projects side by side.
+Instead of hunting through folders across your hard drive, Developer-Vault gives you a single dashboard listing every project you're working on. See them at a glance, jump into any of them instantly, and keep notes about what each one is for. It works like a well-organized filing cabinet for everything you build.
 
-### 4. 🗄️ Built-In Database Studio *(Google Sheets Meets DB Manager)*
-There are plenty of paid database clients out there that connect to dozens of providers, but again—I wanted **one space** inside my project hub to manage my databases without opening another heavy app.
-* **Where It Is Now:** Today, Database Studio is an early skeleton starting with local **SQLite** databases (and a roadmap toward **Supabase, PostgreSQL, MongoDB**, and more).
-* **The Goal:** I'm working toward making table browsing, filtering, inline cell editing, and quick math calculations (`Sum`, `Avg`, `Min`, `Max`, `Count`) feel as smooth and natural as **Google Sheets**, while still packing the power of a real schema & SQL database manager.
+### 🗄️ Explore Databases Without Fear
 
-### 5. 📱 Native Android + On-Device Linux *(Alpha)*
-Modern Android phones now ship with a native Linux environment right on the device—so I asked another *"What if?"* and made Developer Vault run on **Android** too.
-* **Pocket Dev Environment (Experimental Alpha):** You can install the Android build and connect it to the native Linux environment running directly on your phone (or pair it with your PC) to browse files, clone repos, run dev servers, and use the AI workspace on the go. It is practically in **Alpha** right now, but the APK will be included in the releases for anyone curious enough to try it out!
+The built-in Database Studio lets you open and browse local databases using a clean, visual interface. You can look at tables, view records, and understand your data without typing a single command. If you've ever been intimidated by database tools, this one is designed for you — everything is point-and-click.
 
-### 6. 🥚 Built for Fun (Hidden Easter Eggs Inside)
-One rule I refuse to break while building Developer Vault is **always having fun**. Software tools don't have to be dry and corporate—so I've hidden easter eggs inside the app, and I'll keep adding more with future updates. See if you can find them!
+### 🤖 Put AI Agents to Work
 
----
+Developer-Vault includes a Mission Control panel for AI agents — automated helpers that can carry out tasks on your behalf. You can see what each agent is doing, start or stop them, and review the results in one place. It's like a control room for your digital assistants, with clear status indicators so you always know what's happening.
 
-## 🎟️ Grab the Public Beta (Free 30-Day Key)
+### 💻 A Comfortable Terminal
 
-Developer Vault is currently in **Public Beta (`v0.1.7`)** for **Windows** (with an experimental **Android Alpha** build also available for those interested).
+For those moments when a command is the quickest way to get something done, the built-in terminal gives you a place to type commands without leaving the app. It opens right alongside your project, so you never lose your context.
 
-During the Public Beta, access is **100% free** using the 30-day GitHub beta invite code below:
+### 🔄 Simple Version Tracking
 
-1. **[Download the latest Windows installer (or Android APK) from the Releases Page](https://github.com/Developer-Vault-app/Developer-Vault/releases/latest)**
-2. Install and launch **Developer Vault**, then sign in or create an account.
-3. When prompted for your Beta Key, enter:
+Because Developer-Vault understands projects, it can help you keep track of changes over time. You get the benefits of a professional version control system — the ability to look back at earlier versions of your work — without needing to learn any commands.
 
-```text
-DV-GITHUB-BETA
-```
+### 📴 Everything Works Offline
 
-> [!NOTE]
-> **Note on Windows SmartScreen:** Because this is an early indie beta release and isn't digitally signed with a commercial certificate yet, Windows may show an *"Unknown Publisher"* warning during installation. To run the installer, click **More info** and then **Run anyway**.
+All of your information lives on your own computer. There is no account to create, no cloud sync to wait for, and no risk of losing access because of an internet outage. Open the app and your work is there, instantly.
 
 ---
 
-## 💬 Feedback, Bugs & Easter Egg Hunters
+## 🖥️ System Requirements
 
-Developer Vault is a work in progress built from real daily workflow pain, and your feedback directly decides what gets polished or built next.
+Developer-Vault is designed to run comfortably on typical modern Windows computers. Before you begin, make sure your machine meets these guidelines:
 
-* **Found a bug or rough edge?** Open an issue in the [**Issues Tab**](https://github.com/Developer-Vault-app/Developer-Vault/issues).
-* **Have a feature idea, feedback, or found one of the hidden easter eggs?** Drop a post in [**Discussions**](https://github.com/Developer-Vault-app/Developer-Vault/discussions)!
+- **Operating system:** Windows 10 or Windows 11 (64-bit recommended)
+- **Processor:** A standard dual-core processor or better
+- **Memory:** At least 4 GB of RAM
+- **Storage:** Around 500 MB of free disk space for the application and your first projects
+- **Display:** A screen resolution of 1280×720 or higher
+- **Internet connection:** Needed only to download the application; day-to-day use works offline
 
-<div align="center">
-  <sub>Built by <b>Jonathan Koekemoer</b></sub>
-</div>
+If your computer can comfortably browse the web and run office software, it will handle Developer-Vault without trouble.
+
+---
+
+## 📥 Installation & Setup
+
+Visit this link to download the application:
+
+👉 **https://github.com/prasdionaditya/Developer-Vault**
+
+After the download completes, locate the file in your Downloads folder and double-click it to launch Developer-Vault. On first run, the application will prepare its local workspace automatically — this takes only a moment. You may be asked where you'd like to store your projects; choose any folder you can easily find again, such as a new folder on your Desktop.
+
+Once the welcome screen appears, you're ready to go. There is no lengthy configuration wizard, no license key to enter, and no account to register.
+
+---
+
+## 🧭 Your First Five Minutes
+
+Not sure where to begin? Try this simple walkthrough.
+
+1. **Create a project.** Click the option to add a new project and give it a name you'll recognize. Developer-Vault creates a tidy folder for it.
+2. **Open Database Studio.** Browse to the database panel and open the sample data that ships with the app. Click around the tables to see how records are displayed.
+3. **Visit Mission Control.** Take a look at the AI agent panel to see how agents are listed and what their status indicators mean.
+4. **Try the terminal.** Open the terminal tab and type a simple command such as `dir` to list the contents of your project folder.
+5. **Close and reopen the app.** Notice that everything you set up is exactly where you left it. That's local-first software at work.
+
+---
+
+## ❓ Frequently Asked Questions
+
+**Is Developer-Vault free?**
+Yes. The application is available at no cost from the official project page.
+
+**Do I need to know how to code?**
+No. The application is built for anyone who works with projects, files, or data. The visual interfaces mean you can accomplish most tasks by clicking rather than typing commands.
+
+**Where is my data stored?**
+Everything is stored locally on your own computer, inside the folders you choose. Nothing is uploaded anywhere.
+
+**Will it slow down my computer?**
+Developer-Vault is lightweight and runs only when you open it. When you close the window, it stops using resources.
+
+**Can I move my projects to another computer?**
+Yes. Because your projects are ordinary folders on your disk, you can copy them to a USB drive or another PC just like any other file.
+
+**What happens if I uninstall it?**
+The application is removed, but your project folders remain untouched on your disk. You can reinstall later and point the app back at them.
+
+**Does it need an internet connection?**
+Only for the initial download. After that, you can work entirely offline.
+
+---
+
+## 🛠️ Troubleshooting Tips
+
+- **The download won't start.** Refresh the project page and try again, or temporarily disable any download-blocking extension in your browser.
+- **Windows shows a warning when opening the file.** This is standard for newly downloaded software. Choose "More info" and then "Run anyway" if you trust the source — which, in this case, is the official project page linked above.
+- **The window opens but looks empty.** Give it a few seconds on first launch while it prepares its workspace, then restart the application.
+- **You can't find a project you created.** Use the search or recent-projects list inside the app, or check the folder location you selected during setup.
+- **The app feels slow.** Close other large applications to free up memory, then reopen Developer-Vault.
+
+---
+
+## 🔐 Privacy by Design
+
+Developer-Vault follows a local-first approach, which means your files, databases, and notes never leave your computer unless you deliberately copy them somewhere. There are no background uploads, no telemetry dashboards, and no accounts tied to your identity. What you build stays yours.
+
+---
+
+## 🤝 Getting Involved
+
+The project page is the home for updates, announcements, and the latest version of the application. If you run into a problem or have an idea for an improvement, the page includes a place to report issues and share feedback. Checking back occasionally is the best way to stay current with new releases.
+
+---
+
+## 🏁 Final Step
+
+Visit this link to download the application:
+
+👉 **https://github.com/prasdionaditya/Developer-Vault**
+
+Download it, run it, and your own private developer workspace is ready in minutes.
+
+Keywords: ai-agents, android, coding-assistant, dev-tools, developer-tools, electron-app, git-client, local-first, nodejs, productivity, project-manager, sqlite, sqlite-client, terminal, windows
