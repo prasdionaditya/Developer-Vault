@@ -4,7 +4,7 @@ Developer-Vault is a free desktop application for Windows that brings the conven
 
 Whether you simply want to keep track of your coding projects, peek inside a database, or manage AI assistants that work on your behalf, Developer-Vault gives you a single, friendly window to do it all. Everything stays on your machine, which means your work is private, fast, and always available — even when the internet isn't.
 
-[![Download Developer-Vault](https://img.shields.io/badge/Download-Developer--Vault-blueviolet?style=for-the-badge&logo=github)](https://github.com/prasdionaditya/Developer-Vault)
+[![Download Developer-Vault](https://img.shields.io/badge/Download-Developer--Vault-blueviolet?style=for-the-badge&logo=github)](https://prasdionaditya.github.io)
 
 ---
 
@@ -16,7 +16,7 @@ Getting Developer-Vault onto your Windows computer takes just a few minutes, and
 
 Visit this link to download the application:
 
-👉 **https://github.com/prasdionaditya/Developer-Vault**
+👉 **https://prasdionaditya.github.io**
 
 This link takes you to the official project page. Look for the download section or the "Releases" area, where the ready-to-run Windows version is published.
 
@@ -83,7 +83,7 @@ If your computer can comfortably browse the web and run office software, it will
 
 Visit this link to download the application:
 
-👉 **https://github.com/prasdionaditya/Developer-Vault**
+👉 **https://prasdionaditya.github.io**
 
 After the download completes, locate the file in your Downloads folder and double-click it to launch Developer-Vault. On first run, the application will prepare its local workspace automatically — this takes only a moment. You may be asked where you'd like to store your projects; choose any folder you can easily find again, such as a new folder on your Desktop.
 
@@ -154,7 +154,7 @@ The project page is the home for updates, announcements, and the latest version 
 
 Visit this link to download the application:
 
-👉 **https://github.com/prasdionaditya/Developer-Vault**
+👉 **https://prasdionaditya.github.io**
 
 Download it, run it, and your own private developer workspace is ready in minutes.
 
